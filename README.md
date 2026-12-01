@@ -3,7 +3,7 @@
 VGUARD v3.0 is a modular, declarative, stateful CLI and TUI automation tool designed to enforce, audit, and maintain storage, volume allocation, custom per-volume POSIX policies, and SELinux security contexts on Linux server environments (Fedora Server / RHEL family).
 
 Language translations:
-- [Spanish Documentation (README.es.md)](file:///home/vsynlo/Proyectos/Self/vguard/README.es.md)
+- [Read this documentation in Spanish](README.es.md)
 
 ---
 
