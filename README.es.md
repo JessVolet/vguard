@@ -3,7 +3,7 @@
 VGUARD v3.0 es una herramienta de automatización modular, declarativa y con estado (**Stateful Workspace Context**) con soporte TUI (Interfaz de Usuario de Texto) e inspección en LECTURA PURA (Read-Only) diseñada para aplicar, auditar y mantener las políticas de almacenamiento, permisos POSIX personalizados por volumen/subcarpeta y contextos de seguridad SELinux en entornos de servidor Linux (familia Fedora Server / RHEL).
 
 Traducciones de documentación:
-- [Documentación en Inglés (README.md)](file:///home/vsynlo/Proyectos/Self/vguard/README.md)
+- [Read this documentation in English](README.md)
 
 ---
 
